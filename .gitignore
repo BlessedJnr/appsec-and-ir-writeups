@@ -1,0 +1,11 @@
+# Packet captures, Burp project files & secrets
+*.pcap
+*.pcapng
+*.burp
+.env
+.env.*
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
